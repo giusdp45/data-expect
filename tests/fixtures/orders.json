@@ -1,0 +1,8 @@
+[
+  {"id": 101, "region": "US", "amount": 12.5, "coupon": null},
+  {"id": 102, "region": "GB", "amount": 0.0, "coupon": "GIFT"},
+  {"id": 102, "region": "xx", "amount": -4.5, "coupon": null},
+  {"id": 103, "region": "FR", "amount": 28.0, "coupon": null},
+  {"id": 104, "region": null, "amount": null, "coupon": null},
+  {"id": 105, "region": "GB", "amount": 14.0, "coupon": null}
+]

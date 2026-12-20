@@ -1,0 +1,242 @@
+{
+  "name": "orders",
+  "id": null,
+  "expectations": [
+    {
+      "type": "expect_table_row_count_to_equal",
+      "kwargs": {
+        "value": 6
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_table_row_count_to_be_between",
+      "kwargs": {
+        "min_value": 8
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_table_column_count_to_equal",
+      "kwargs": {
+        "value": 4
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_table_column_count_to_be_between",
+      "kwargs": {
+        "max_value": 5.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_table_columns_to_match_ordered_list",
+      "kwargs": {
+        "column_list": [
+          "id",
+          "region",
+          "amount",
+          "coupon"
+        ]
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_to_exist",
+      "kwargs": {
+        "column": "id",
+        "column_index": 0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_to_exist",
+      "kwargs": {
+        "column": "missing"
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_be_unique",
+      "kwargs": {
+        "column": "id"
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "region",
+        "mostly": 0.8
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_be_null",
+      "kwargs": {
+        "column": "coupon"
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "mostly": 0.6,
+        "min_value": 0.0,
+        "strict_min": true
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "column": "region",
+        "value_set": [
+          "US",
+          "GB",
+          "FR"
+        ]
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_not_be_in_set",
+      "kwargs": {
+        "column": "region",
+        "value_set": [
+          "xx"
+        ]
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "column": "region",
+        "regex": "^[A-Z]{2}$"
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_values_to_not_match_regex",
+      "kwargs": {
+        "column": "region",
+        "regex": "x"
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_value_lengths_to_equal",
+      "kwargs": {
+        "column": "region",
+        "value": 2.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_value_lengths_to_be_between",
+      "kwargs": {
+        "column": "region",
+        "min_value": 1,
+        "max_value": 3
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_min_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_max_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 30.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "min_value": 10.0,
+        "max_value": 12.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_median_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "min_value": 11.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_sum_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 50.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_stdev_to_be_between",
+      "kwargs": {
+        "column": "amount",
+        "min_value": 5.0
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_unique_value_count_to_be_between",
+      "kwargs": {
+        "column": "region",
+        "max_value": 4
+      },
+      "meta": {},
+      "severity": "critical"
+    },
+    {
+      "type": "expect_column_proportion_of_unique_values_to_be_between",
+      "kwargs": {
+        "column": "region",
+        "min_value": 0.9
+      },
+      "meta": {},
+      "severity": "critical"
+    }
+  ],
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "notes": null
+}

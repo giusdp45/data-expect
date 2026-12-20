@@ -1,0 +1,10 @@
+{
+  "name": "customers",
+  "expectations": [
+    {"type": "expect_column_values_to_not_be_null", "kwargs": {"column": "name"}},
+    {"type": "expect_column_values_to_be_unique", "kwargs": {"column": "email"}},
+    {"type": "expect_column_values_to_match_regex", "kwargs": {"column": "email", "regex": "^[^@ ]+@[^@ ]+[.][^@ ]+$"}},
+    {"type": "expect_column_values_to_be_between", "kwargs": {"column": "age", "min_value": 0, "max_value": 120}},
+    {"type": "expect_column_values_to_be_between", "kwargs": {"column": "salary", "min_value": 0, "strict_min": true}}
+  ]
+}

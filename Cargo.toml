@@ -1,0 +1,40 @@
+[package]
+name = "data-expect"
+version = "0.1.0"
+edition = "2024"
+description = "Run Great Expectations 1.x suites in Rust without Python. Validate tabular data with 24 expectation types."
+license = "MIT"
+repository = "https://github.com/giusdp45/data-expect"
+documentation = "https://docs.rs/data-expect"
+readme = "README.md"
+keywords = ["great-expectations", "data-quality", "validation", "csv", "parquet"]
+categories = ["science", "command-line-utilities", "parsing"]
+include = ["/src/**", "/README.md", "/LICENSE", "/examples/**", "/tests/**", "/benches/**", "/COMPATIBILITY.md", "/tools/gx_reference.py"]
+
+[workspace]
+members = ["bindings/python"]
+default-members = ["."]
+
+[features]
+default = []
+arrow = ["dep:arrow-array", "dep:arrow-schema"]
+parquet = ["arrow", "dep:parquet"]
+polars = ["dep:polars-core"]
+
+[dependencies]
+csv = "1.3"
+regex = "1.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+thiserror = "2"
+arrow-array = { version = "60", optional = true }
+arrow-schema = { version = "60", optional = true }
+parquet = { version = "60", optional = true, default-features = false, features = ["arrow", "snap"] }
+polars-core = { version = "0.55", optional = true, default-features = false }
+
+[package.metadata.docs.rs]
+all-features = true
+
+[[bench]]
+name = "validation"
+harness = false
